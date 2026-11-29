@@ -2,3 +2,25 @@
 ---
 
 @import "jekyll-theme-minimal";
+
+header img {
+  max-width: 100%;
+}
+
+section img {
+  max-width: 100%;
+}
+
+header .copyright {
+  margin-top: 30px;
+  color: #999;
+}
+
+.archive-note {
+  font-size: 13px;
+  color: #6a6a6a;
+  background: #f7f7f7;
+  border-left: 3px solid #d0d0d0;
+  padding: 8px 12px;
+  margin-bottom: 24px;
+}

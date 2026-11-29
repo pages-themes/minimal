@@ -1,12 +1,74 @@
 title: Kevin Ramlal
-logo: /circle-cropped.png
-description: Market Making + Market Microstructure + Python
-show_downloads: true
-google_analytics:
+description: Rates · Macro · Market microstructure
+author: Kevin Ramlal
+url: https://kevinramlal.github.io
+logo: /assets/img/profile.png
+lang: en-GB
+
 markdown: kramdown
-theme: jekyll-theme-minimal
-roadmaplogo: /mmrm.PNG
-qbooklogo: /qblogo1.JPG
-about: /aboutme.md
-rmdescription: A Resource for Introductory Market Making and Market Microstructure Theory
-qbookghub: https://github.com/kevinramlal/Q-Book
+kramdown:
+  math_engine: mathjax
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-redirect-from
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+
+# Links shown in the sidebar on every page that doesn't set its own `nav`.
+nav:
+  - title: About
+    url: /about.html
+  - title: Archive
+    url: /archive/
+  - title: GitHub
+    url: https://github.com/kevinramlal
+  - title: LinkedIn
+    url: https://www.linkedin.com/in/kevinramlal/
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      permalink: /writing/:title/
+  - scope:
+      path: "archive"
+    values:
+      archived: true
+  - scope:
+      path: "archive/roadmap"
+    values:
+      mathjax: true
+      header_logo: /archive/roadmap/roadmap-logo.png
+      header_tagline: A resource for introductory market making and market microstructure theory
+      nav:
+        - title: Roadmap contents
+          url: /archive/roadmap/
+        - title: Archive
+          url: /archive/
+        - title: Home
+          url: /
+  - scope:
+      path: "archive/qbook"
+    values:
+      header_logo: /archive/qbook/qbook-logo.jpg
+      header_tagline: Limit order book simulator
+      nav:
+        - title: Q-Book on GitHub
+          url: https://github.com/kevinramlal/Q-Book
+        - title: Archive
+          url: /archive/
+        - title: Home
+          url: /
